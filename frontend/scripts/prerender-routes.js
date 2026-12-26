@@ -74,6 +74,30 @@ function translationContent(key) {
   return parts;
 }
 
+// Wygląd strony, zanim załaduje się JavaScript - bez tego przez chwilę widać goły tekst na białym tle.
+// Kolory i rozmiary odpowiadają ciemnemu motywowi aplikacji (styles/theme.js). Strona główna wygląda
+// w aplikacji zupełnie inaczej niż ten tekst, więc najpierw pokazuje kółko ładowania, a tekst dopiero po 3 s.
+const PRELOAD_CSS = [
+  "html,body{background:#121212}",
+  "#pre{box-sizing:border-box;width:80vw;margin:55px auto 20px;padding:32px;border-radius:12px;color:#fff;background:linear-gradient(135deg,#1f2937 0%,#374151 100%);font:400 1rem/1.5 Roboto,Helvetica,Arial,sans-serif}",
+  "#pre>*{max-width:760px;margin-left:auto;margin-right:auto}",
+  "#pre h1{margin-top:0;font-size:2.125rem;line-height:1.235;font-weight:600;text-align:center}",
+  "#pre h1~p{color:rgba(255,255,255,.7)}",
+  "#pre h2{margin-top:32px;font-size:1.25rem;font-weight:600}",
+  "#pre h3{font-size:1rem;font-weight:500}",
+  "#pre li{margin-bottom:4px;color:rgba(255,255,255,.7)}",
+  "#pre a{color:#90caf9}",
+  "#pre nav{margin-top:32px;font-size:12px}",
+  "#pre nav ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin:0;padding:0;list-style:none}",
+  "#pre.wait{min-height:80vh;position:relative}",
+  "#pre.wait>*{animation:pre-show .3s 3s both}",
+  "#pre.wait:before{content:'';position:absolute;top:35vh;left:50%;width:40px;height:40px;margin-left:-20px;box-sizing:border-box;border:4px solid rgba(144,202,249,.25);border-top-color:#90caf9;border-radius:50%;animation:pre-spin 1s linear infinite,pre-hide .1s 3s forwards}",
+  "@keyframes pre-show{from{opacity:0}to{opacity:1}}",
+  "@keyframes pre-hide{to{opacity:0}}",
+  "@keyframes pre-spin{to{transform:rotate(360deg)}}",
+  "@media(max-width:600px){#pre{width:95vw;padding:16px}#pre h1{font-size:1.5rem}}",
+].join("");
+
 function renderContent(page, lang) {
   if (!page.h1) return "";
   const parts = [`<h1>${escapeHtml(page.h1)}</h1>`];
@@ -95,7 +119,7 @@ function renderContent(page, lang) {
     for (const { q, a } of page.faq) parts.push(`<h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p>`);
   }
   parts.push(`<nav><ul>${NAV[lang].map(([href, label]) => `<li><a href="${href}">${escapeHtml(label)}</a></li>`).join("")}</ul></nav>`);
-  return `<main style="max-width:720px;margin:0 auto;padding:24px 16px;font-family:sans-serif">${parts.join("")}</main>`;
+  return `<main id="pre"${page.group === "home" ? ' class="wait"' : ""}>${parts.join("")}</main>`;
 }
 
 // linki hreflang do wszystkich wersji językowych tej samej strony
@@ -143,7 +167,7 @@ function renderPage(template, route, page) {
   const headExtra = page.noindex
     ? `<meta name="robots" content="noindex"/>`
     : `<link rel="canonical" href="${url}"/>${alternateLinks(page)}${faqJsonLd(page)}`;
-  html = replaceOnce(html, /<\/head>/, `${headExtra}</head>`, "</head>");
+  html = replaceOnce(html, /<\/head>/, `<style>${PRELOAD_CSS}</style>${headExtra}</head>`, "</head>");
   html = replaceOnce(html, /<div id="root"><\/div>/, `<div id="root">${renderContent(page, lang)}</div>`, "#root");
   return html;
 }
