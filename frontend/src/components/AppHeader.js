@@ -1,6 +1,6 @@
 import React from "react";
-import { Box, Select, MenuItem } from "@mui/material";
-import { useLocation, useNavigate } from "react-router-dom";
+import { Box, Link, Select, MenuItem } from "@mui/material";
+import { Link as RouterLink, useLocation, useNavigate } from "react-router-dom";
 import PrivacyPolicy from "./PrivacyPolicy";
 import Donate from "./Donate";
 import AdminBadge from "./AdminBadge";
@@ -19,6 +19,8 @@ export default function AppHeader({ i18n }) {
 
   // normalizacja: pl-PL -> pl
   const currentLang = i18n.language?.split("-")[0] || "pl";
+  const homePath = localizedPath("/", currentLang) || "/";
+  const isHome = ["/", "/en", "/uk"].includes(location.pathname.replace(/\/+$/, "") || "/");
 
   return (
     <Box
@@ -34,6 +36,13 @@ export default function AppHeader({ i18n }) {
         fontSize: "0.875rem",
       }}
     >
+      {/* powrót na stronę główną z podstron - ludzie z Google trafiają na nie bezpośrednio */}
+      {!isHome && (
+        <Link component={RouterLink} to={homePath} underline="hover" sx={{ mr: "auto", fontWeight: 600 }}>
+          ← PhotoIDCreator
+        </Link>
+      )}
+
       <AdminBadge />
 
       <PrivacyPolicy sx={{ cursor: "pointer", fontSize: "0.875rem" }} />
