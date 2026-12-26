@@ -84,6 +84,10 @@ function renderContent(page, lang) {
     parts.push(`<h2>${escapeHtml(section.h2)}</h2>`);
     for (const p of section.paragraphs || []) parts.push(`<p>${escapeHtml(p)}</p>`);
     if (section.list) parts.push(`<ul>${section.list.map((li) => `<li>${escapeHtml(li)}</li>`).join("")}</ul>`);
+    if (section.links) {
+      const items = section.links.map(([href, label, note]) => `<li><a href="${href}">${escapeHtml(label)}</a> – ${escapeHtml(note)}</li>`);
+      parts.push(`<ul>${items.join("")}</ul>`);
+    }
     if (section.link) parts.push(`<p><a href="${section.link[0]}">${escapeHtml(section.link[1])}</a></p>`);
   }
   if (page.faq) {

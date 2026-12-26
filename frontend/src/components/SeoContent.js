@@ -30,6 +30,15 @@ const SeoContent = ({ page }) => {
               ))}
             </Box>
           )}
+          {section.links && (
+            <Box component="ul" sx={{ pl: 3, m: 0, color: "text.secondary" }}>
+              {section.links.map(([href, label, note]) => (
+                <Typography key={href} component="li" variant="body1" sx={{ mb: 0.5 }}>
+                  <Link component={RouterLink} to={href}>{label}</Link> – {note}
+                </Typography>
+              ))}
+            </Box>
+          )}
           {section.link && (
             <Link component={RouterLink} to={section.link[0]}>{section.link[1]}</Link>
           )}

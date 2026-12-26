@@ -13,10 +13,12 @@ import { darkTheme } from "../styles/theme";
 import { useTranslation } from "react-i18next";
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import SEO from "../components/SEO";
+import SeoContent from "../components/SeoContent";
+import SEO_PAGES from "../constants/seoPages.json";
 
 const IdRequirementsPage = () => {
   const navigate = useNavigate();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const isSmallScreen = useMediaQuery("(max-width:600px)");
 
   const title = t('idRequirements.title');
@@ -61,7 +63,7 @@ const IdRequirementsPage = () => {
         </IconButton>
 
         {/* Tytuł */}
-        <Typography variant={isSmallScreen ? "h5" : "h4"} fontWeight={600}>
+        <Typography variant={isSmallScreen ? "h5" : "h4"} component="h1" fontWeight={600}>
           {title}
         </Typography>
 
@@ -119,6 +121,9 @@ const IdRequirementsPage = () => {
         <Typography variant="body1" fontWeight={600} sx={{ maxWidth: 700 }}>
           {footer}
         </Typography>
+
+        {/* Linki do stron dokumentów - treść jest tylko po polsku */}
+        {i18n.language?.split("-")[0] === "pl" && <SeoContent page={SEO_PAGES["/id-requirements"]} />}
       </Box>
     </ThemeProvider>
   );

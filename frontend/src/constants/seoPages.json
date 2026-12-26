@@ -27,12 +27,47 @@
   },
   "/id-requirements": {
     "title": "Wymagania zdjęcia do dowodu i paszportu – PhotoIDCreator",
-    "description": "Wymagania zdjęcia do dowodu osobistego, paszportu i legitymacji: wymiary 35×45 mm, jasne tło, wyraźna twarz, neutralny wyraz twarzy. Zobacz przykłady poprawnych i błędnych zdjęć.",
+    "description": "Wymagania zdjęcia do dowodu osobistego, paszportu i legitymacji: wymiary 35×45 mm, białe tło, wyraźna twarz, neutralny wyraz twarzy. Zobacz przykłady poprawnych i błędnych zdjęć.",
     "h1": "Wymagania zdjęcia do dowodu osobistego i paszportu",
     "paragraphs": [
-      "Zdjęcie do dowodu osobistego i paszportu musi mieć wymiary 35×45 mm, jasne i jednolite tło, a twarz powinna być wyraźna, dobrze oświetlona i skierowana na wprost. Sprawdź przykłady poprawnych i niepoprawnych zdjęć."
+      "Zdjęcie do dowodu osobistego i paszportu musi mieć wymiary 35×45 mm i białe tło bez cieni, a twarz powinna być wyraźna, dobrze oświetlona i skierowana na wprost. Sprawdź przykłady poprawnych i niepoprawnych zdjęć."
     ],
-    "i18n": "idRequirements"
+    "i18n": "idRequirements",
+    "sections": [
+      {
+        "h2": "Zdjęcie do konkretnego dokumentu",
+        "paragraphs": [
+          "Wymiary 35×45 mm są wspólne dla poniższych dokumentów, ale szczegóły potrafią się różnić. Wybierz dokument, aby zobaczyć, na co zwrócić uwagę."
+        ],
+        "links": [
+          [
+            "/zdjecie-do-paszportu",
+            "Zdjęcie do paszportu",
+            "także dla dziecka i do wniosku online"
+          ],
+          [
+            "/zdjecie-do-prawa-jazdy",
+            "Zdjęcie do prawa jazdy",
+            "wydruk i wymagania pliku elektronicznego"
+          ],
+          [
+            "/zdjecie-do-legitymacji",
+            "Zdjęcie do legitymacji",
+            "studenckiej i szkolnej"
+          ],
+          [
+            "/karta-pobytu",
+            "Zdjęcie do karty pobytu",
+            "dla cudzoziemców składających wniosek w Polsce"
+          ],
+          [
+            "/szablon-zdjecia-do-dowodu",
+            "Szablon zdjęcia do dowodu 10×15",
+            "jak ułożyć i wydrukować zdjęcia w skali 1:1"
+          ]
+        ]
+      }
+    ]
   },
   "/foto-tips": {
     "title": "Jak zrobić dobre zdjęcie do dokumentu telefonem – PhotoIDCreator",
@@ -122,43 +157,61 @@
     "description": "Zrób zdjęcie do paszportu telefonem. PhotoIDCreator przytnie je do 35×45 mm, wyrówna tło i przygotuje arkusz 10×15 do druku – także dla Polaków za granicą.",
     "h1": "Zdjęcie do paszportu online",
     "paragraphs": [
-      "Zdjęcie do polskiego paszportu ma takie same wymagania jak zdjęcie do dowodu osobistego: 35×45 mm, jasne jednolite tło i twarz na wprost. Zrób je telefonem w domu, a PhotoIDCreator przytnie je do wymaganego rozmiaru, usunie tło i przygotuje arkusz do druku.",
-      "To wygodne rozwiązanie także dla Polaków mieszkających za granicą, którzy składają wniosek o paszport w konsulacie – arkusz 10×15 cm wydrukujesz w każdym punkcie foto."
+      "Do wniosku o paszport składanego w urzędzie potrzebujesz wydrukowanego, kolorowego zdjęcia 35×45 mm. Zrób je telefonem w domu, a PhotoIDCreator przytnie je do tego rozmiaru, usunie tło i ułoży na arkuszu do druku.",
+      "To wygodne rozwiązanie także dla Polaków mieszkających za granicą, którzy składają wniosek o paszport w konsulacie – arkusz 10×15 cm wydrukujesz w punkcie foto."
     ],
     "sections": [
       {
-        "h2": "Wymagania zdjęcia do paszportu",
+        "h2": "Zdjęcie do paszportu dziecka do 5 lat",
         "paragraphs": [
-          "Zdjęcie do paszportu ma dokładnie te same wymagania co zdjęcie do dowodu osobistego, więc jedno zdjęcie wystarczy do obu dokumentów."
+          "Przy najmłodszych dzieciach przepisy są łagodniejsze: na zdjęciu dziecko może mieć zamknięte oczy, otwarte usta lub nienaturalny wyraz twarzy. Nadal obowiązuje jednak kilka zasad:"
         ],
-        "link": [
-          "/id-requirements",
-          "Zobacz wymagania zdjęcia do dowodu z przykładami"
+        "list": [
+          "głowa ustawiona prosto,",
+          "twarz odsłonięta – nie zasłaniają jej włosy ani zabawka,",
+          "jasne, jednolite tło,",
+          "w kadrze nie widać innych osób."
         ]
       },
       {
-        "h2": "Zdjęcie do paszportu dziecka",
+        "h2": "Jak sfotografować niemowlę",
         "paragraphs": [
-          "Zdjęcie dziecka również musi mieć 35×45 mm i jasne tło. Niemowlę najłatwiej sfotografować z góry, kładąc je na jasnym prześcieradle. U małych dzieci wymagania co do wyrazu twarzy są łagodniejsze, ale twarz powinna być dobrze widoczna."
+          "Połóż dziecko na jasnym, gładkim prześcieradle i zrób zdjęcie z góry, stojąc tak, żeby nie rzucać cienia na twarz. Zrób kilka ujęć i wybierz to, na którym głowa jest ustawiona najprościej."
+        ]
+      },
+      {
+        "h2": "Plik do wniosku online o paszport dziecka",
+        "paragraphs": [
+          "Do wniosku online o paszport dla dziecka, które nie ma jeszcze 12 lat, dołącza się zdjęcie w pliku: co najmniej 768×1004 piksele, maksymalnie 2,5 MB, w proporcjach 35×45 mm. Pojedyncze zdjęcie JPG z PhotoIDCreator ma 827×1063 piksele."
+        ]
+      },
+      {
+        "h2": "Pozostałe wymagania",
+        "paragraphs": [
+          "Tło, ustawienie twarzy, okulary i nakrycie głowy – te zasady są wspólne dla paszportu i dowodu osobistego."
+        ],
+        "link": [
+          "/id-requirements",
+          "Zobacz wymagania zdjęcia do dowodu i paszportu z przykładami"
         ]
       }
     ],
     "faq": [
       {
-        "q": "Czy zdjęcie do paszportu jest takie samo jak do dowodu?",
-        "a": "Tak. W Polsce zdjęcie do paszportu i dowodu osobistego ma te same wymagania: 35×45 mm, jasne tło, twarz zajmująca 70–80% zdjęcia. Jedno zdjęcie wystarczy do obu dokumentów."
+        "q": "Czy mogę użyć tego samego zdjęcia do paszportu i dowodu?",
+        "a": "Tak, wymagania są wspólne. Zdjęcie musi być zrobione nie wcześniej niż 6 miesięcy przed złożeniem każdego z wniosków."
       },
       {
-        "q": "Czy mogę zrobić zdjęcie do paszportu w domu?",
-        "a": "Tak. Wystarczy telefon, jasna ściana i dobre światło z przodu (np. okno). PhotoIDCreator przytnie zdjęcie i zamieni tło na jednolite."
+        "q": "Czy dziecko może mieć na zdjęciu do paszportu zamknięte oczy?",
+        "a": "Tak, jeśli nie ukończyło 5 lat. Dopuszczalne są wtedy także otwarte usta i nienaturalny wyraz twarzy."
       },
       {
-        "q": "Ile kosztuje przygotowanie zdjęcia?",
-        "a": "Wgranie zdjęcia, kadrowanie, usunięcie tła i podgląd arkusza nie wymagają rejestracji. Płacisz jednorazowo 8 zł dopiero za pobranie gotowego arkusza w wysokiej rozdzielczości."
+        "q": "Papierowe zdjęcie czy plik – czego potrzebuję do paszportu?",
+        "a": "Gdy składasz wniosek w urzędzie, potrzebujesz zdjęcia wydrukowanego. Plik dołącza się do wniosku online o paszport dla dziecka do 12 lat."
       },
       {
-        "q": "Gdzie wydrukować arkusz?",
-        "a": "Arkusz 10×15 cm wydrukujesz w dowolnym punkcie foto lub automacie, np. w Rossmannie, albo w domu na papierze fotograficznym. Drukuj w skali 100%, bez dopasowywania do strony, żeby zdjęcia miały dokładnie 35×45 mm."
+        "q": "Ile kosztuje zdjęcie do paszportu w PhotoIDCreator?",
+        "a": "8 zł za pobranie arkusza do druku albo pojedynczego zdjęcia JPG. Efekt zobaczysz na podglądzie przed zapłatą."
       }
     ],
     "cta": "Zrób zdjęcie teraz"
@@ -249,40 +302,63 @@
   },
   "/zdjecie-do-prawa-jazdy": {
     "title": "Zdjęcie do prawa jazdy online 35×45 – PhotoIDCreator",
-    "description": "Zrób zdjęcie do prawa jazdy telefonem. Aplikacja przytnie je do 35×45 mm, wyrówna tło i przygotuje arkusz 10×15 do druku.",
+    "description": "Zdjęcie do prawa jazdy: 35×45 mm, jasne tło, a w wersji elektronicznej 480×615 px i do 100 KB. Zrób je telefonem i przygotuj arkusz 10×15 do druku.",
     "h1": "Zdjęcie do prawa jazdy online",
     "paragraphs": [
-      "Zdjęcie do prawa jazdy w Polsce ma te same wymagania co zdjęcie do dowodu osobistego: 35×45 mm, jasne jednolite tło, twarz na wprost i neutralny wyraz twarzy. Zrób je telefonem, a PhotoIDCreator przygotuje je do druku.",
-      "Zdjęcie przyda się przy wniosku o pierwsze prawo jazdy (profil kandydata na kierowcę, PKK) i przy wymianie dokumentu."
+      "Zdjęcie do prawa jazdy jest potrzebne, gdy zaczynasz kurs i zakładasz profil kandydata na kierowcę (PKK), a także przy wymianie dokumentu. Na papierze ma wymiary 35×45 mm i musi być kolorowe.",
+      "Zrób zdjęcie telefonem, a PhotoIDCreator przytnie je, wyrówna tło i ułoży na arkuszu, który wydrukujesz w punkcie foto."
     ],
     "sections": [
       {
-        "h2": "Wymagania zdjęcia do prawa jazdy",
+        "h2": "Jak powinno wyglądać zdjęcie do prawa jazdy",
+        "list": [
+          "Patrzysz przed siebie, masz zamknięte usta i naturalny wyraz twarzy.",
+          "Oczy są otwarte, źrenice widoczne, a włosy ich nie zasłaniają.",
+          "Widać całą głowę i najwyżej górną część barków, a twarz zajmuje 70–80% zdjęcia.",
+          "Tło jest jasne i jednolite, a kontur twarzy wyraźnie się od niego odcina.",
+          "Zdjęcie zrobiono nie wcześniej niż 6 miesięcy przed złożeniem wniosku."
+        ]
+      },
+      {
+        "h2": "Zdjęcie do prawa jazdy w pliku",
         "paragraphs": [
-          "Zdjęcie do prawa jazdy ma te same wymagania co zdjęcie do dowodu osobistego, więc możesz użyć tego samego zdjęcia."
+          "Wymagania pliku są inne niż przy dowodzie i paszporcie: JPEG o wymiarach 480×615 pikseli i wielkości do 100 KB, w przestrzeni barw sRGB, z datą wykonania zapisaną w danych EXIF.",
+          "Zdjęcie JPG z PhotoIDCreator ma 827×1063 piksele i jest przeznaczone przede wszystkim do dowodu i paszportu. Do prawa jazdy polecamy arkusz do druku – sam plik trzeba by dodatkowo zmniejszyć i uzupełnić o dane EXIF."
+        ]
+      },
+      {
+        "h2": "Ciemne okulary i nakrycie głowy",
+        "paragraphs": [
+          "Ciemne okulary są dozwolone tylko z orzeczeniem o niepełnosprawności, a nakrycie głowy tylko ze względów religijnych i z zaświadczeniem wspólnoty wyznaniowej. W obu przypadkach podobne zdjęcie musisz mieć już w dokumencie tożsamości."
+        ]
+      },
+      {
+        "h2": "Przykłady poprawnych zdjęć",
+        "paragraphs": [
+          "Zobacz, czym różni się zdjęcie, które przejdzie weryfikację, od takiego, które urzędnik może odrzucić."
         ],
         "link": [
           "/id-requirements",
-          "Zobacz wymagania zdjęcia do dowodu z przykładami"
+          "Wymagania zdjęcia do dowodu z przykładami"
         ]
       }
     ],
     "faq": [
       {
-        "q": "Czy zdjęcie do prawa jazdy jest takie samo jak do dowodu?",
-        "a": "Tak, obowiązują te same wymagania: 35×45 mm, jasne tło, twarz na wprost. Możesz użyć tego samego zdjęcia."
+        "q": "Czy zdjęcie z dowodu nadaje się do prawa jazdy?",
+        "a": "Wydrukowane zdjęcie 35×45 mm – tak, jeśli ma nie więcej niż 6 miesięcy. Plik elektroniczny do prawa jazdy ma inne wymiary i limit wielkości niż plik do dowodu."
       },
       {
-        "q": "Czy w prawie jazdy mogę mieć okulary?",
-        "a": "Tak, jeśli szkła nie są przyciemnione, nie odbijają światła, a oczy są dobrze widoczne."
+        "q": "Jaki rozmiar ma zdjęcie do prawa jazdy?",
+        "a": "35×45 mm na papierze, a w pliku 480×615 pikseli."
       },
       {
-        "q": "Ile kosztuje przygotowanie zdjęcia?",
-        "a": "Wgranie zdjęcia, kadrowanie, usunięcie tła i podgląd arkusza nie wymagają rejestracji. Płacisz jednorazowo 8 zł dopiero za pobranie gotowego arkusza w wysokiej rozdzielczości."
+        "q": "Czy na zdjęciu do prawa jazdy muszę pokazać ucho?",
+        "a": "Nie ma takiego wymogu: na zdjęciu patrzysz przed siebie."
       },
       {
-        "q": "Gdzie wydrukować arkusz?",
-        "a": "Arkusz 10×15 cm wydrukujesz w dowolnym punkcie foto lub automacie, np. w Rossmannie, albo w domu na papierze fotograficznym. Drukuj w skali 100%, bez dopasowywania do strony, żeby zdjęcia miały dokładnie 35×45 mm."
+        "q": "Ile kosztuje arkusz ze zdjęciami do prawa jazdy?",
+        "a": "8 zł za pobranie. Zdjęcie i arkusz zobaczysz na podglądzie przed zapłatą."
       }
     ],
     "cta": "Zrób zdjęcie teraz"
